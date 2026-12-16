@@ -5,22 +5,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Paul Coty IV — Modeling</title>
 <meta name="description" content="Paul Coty IV — New York based model. Fashion, commercial, lifestyle and fitness portfolio.">
-<style>*{box-sizing:border-box}body{margin:0;background:#f5f3ee;color:#222;font:15px Arial,sans-serif}a{color:inherit;text-decoration:none}header,footer{display:flex;justify-content:space-between;align-items:center;padding:24px 6%;gap:20px;border-bottom:1px solid #d8d5ce}header a:first-child{font-weight:bold;letter-spacing:-1px;font-size:23px}nav{display:flex;gap:22px;flex-wrap:wrap;font-size:13px}main{max-width:1450px;margin:auto;padding:45px 6% 70px}.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:7%;margin-bottom:90px}.hero img{width:100%;display:block}.eyebrow{font-size:11px;letter-spacing:3px;text-transform:uppercase}h1{font:normal clamp(56px,8vw,120px)/.95 Georgia,serif;letter-spacing:-.065em;margin:25px 0}h2{font:normal 42px Georgia,serif;margin:12px 0 30px}p{line-height:1.7;color:#555}.link{display:inline-block;border-bottom:1px solid;padding-bottom:6px;margin-top:15px}.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.gallery img{width:100%;height:auto;display:block;aspect-ratio:3/4;object-fit:cover}.gallery a:hover{opacity:.85}.info{margin-top:80px;border-top:1px solid #ccc;padding-top:35px;display:grid;grid-template-columns:1fr 1fr;gap:35px}footer{border-top:1px solid #ccc;border-bottom:0;font-size:12px}@media(max-width:650px){header{padding:20px 5%}nav{gap:12px}.hero{grid-template-columns:1fr;gap:25px;margin-bottom:50px}.hero img{max-height:75vh;object-fit:contain}.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.info{grid-template-columns:1fr}main{padding:25px 5% 45px}}header{background:#111417;color:white}
-header a:first-child{letter-spacing:-2px;font-size:26px}
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<style>*{box-sizing:border-box}body{margin:0;background:#f5f3ee;color:#222;font:15px Arial,sans-serif}a{color:inherit;text-decoration:none}footer{display:flex;justify-content:space-between;align-items:center;padding:24px 6%;gap:20px;border-bottom:1px solid #d8d5ce}main{max-width:1450px;margin:auto;padding:45px 6% 70px}.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:7%;margin-bottom:90px}.hero img{width:100%;display:block}.eyebrow{font-size:11px;letter-spacing:3px;text-transform:uppercase}h1{font:normal clamp(56px,8vw,120px)/.95 Georgia,serif;letter-spacing:-.065em;margin:25px 0}h2{font:normal 42px Georgia,serif;margin:12px 0 30px}p{line-height:1.7;color:#555}.link{display:inline-block;border-bottom:1px solid;padding-bottom:6px;margin-top:15px}.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.gallery img{width:100%;height:auto;display:block;aspect-ratio:3/4;object-fit:cover}.gallery a:hover{opacity:.85}.info{margin-top:80px;border-top:1px solid #ccc;padding-top:35px;display:grid;grid-template-columns:1fr 1fr;gap:35px}footer{border-top:1px solid #ccc;border-bottom:0;font-size:12px}@media(max-width:650px){.hero{grid-template-columns:1fr;gap:25px;margin-bottom:50px}.hero img{max-height:75vh;object-fit:contain}.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.info{grid-template-columns:1fr}main{padding:25px 5% 45px}}
+
 .gallery a:last-child{grid-column:span 2}
 .gallery a:last-child img{aspect-ratio:auto;height:auto;aspect-ratio:1.52;object-fit:contain}
-@media(max-width:650px){.gallery a:last-child{grid-column:span 2}.gallery a:last-child img{height:auto}header{gap:10px}nav{font-size:12px;gap:10px}.hero>a{grid-row:1}}
+@media(max-width:650px){.gallery a:last-child{grid-column:span 2}.gallery a:last-child img{height:auto}.hero>a{grid-row:1}}
+
+.nav{height:78px;display:flex;align-items:center;justify-content:space-between;padding:0 5.4%;background:#111417;color:white;position:relative;z-index:2}.logo{font-family:Manrope,sans-serif;font-weight:800;letter-spacing:-2px;font-size:26px}.logo span:first-child{font-weight:400}.dot{color:#b7e5a0}.nav nav{display:flex;gap:35px}.nav nav a{font-size:13px;color:#c5c8c7;transition:color .2s}.nav nav a:hover{color:white}.nav-cta{font-size:12px;border:1px solid #505457;padding:12px 17px;border-radius:50px}.nav-cta span{padding-left:10px}
+.nav{font-family:"DM Sans",sans-serif}
+.nav nav a[aria-current]{color:#b7e5a0}
+@media(max-width:760px){.nav{height:70px}.nav nav{gap:13px}.nav nav a{font-size:11px}.nav-cta{display:none}}
+@media(max-width:390px){.nav{padding:0 3%}.nav nav{gap:8px}.nav .logo{font-size:21px}}
+@media(max-width:340px){.nav{height:auto;flex-direction:column;gap:8px;padding:10px 0}}
 </style>
 </head>
 <body>
-<header>
-<a href="index.html">PCIV.</a>
-<nav>
-<a href="index.html">Creative portfolio</a>
-<a href="#book">Modeling</a>
-<a href="#booking">Contact</a>
-</nav>
-</header>
+<header class="nav"><a class="logo" aria-label="Paul Coty IV home" href="index.html#home">PC<span>IV</span><span class="dot">.</span></a><nav aria-label="Main navigation"><a href="index.html#experience">Experience</a><a href="index.html#work">Work</a><a href="modeling.html" aria-current="page">Modeling</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></nav><a class="nav-cta" href="#booking">Let's connect <span>↗</span></a></header>
 <main>
 <section class="hero">
 <div>
