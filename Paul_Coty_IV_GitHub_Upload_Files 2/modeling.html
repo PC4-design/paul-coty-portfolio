@@ -18,6 +18,10 @@
 @media(max-width:760px){.nav{height:70px}.nav nav{gap:13px}.nav nav a{font-size:11px}.nav-cta{display:none}}
 @media(max-width:390px){.nav{padding:0 3%}.nav nav{gap:8px}.nav .logo{font-size:21px}}
 @media(max-width:340px){.nav{height:auto;flex-direction:column;gap:8px;padding:10px 0}}
+.measurements{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,155px),1fr));gap:0 24px;margin:14px 0 0;font-size:14px;font-variant-numeric:tabular-nums}
+.measurements div{display:flex;justify-content:space-between;padding:12px 0;border-top:1px solid #ccc}
+.measurements dt{color:#555}.measurements dd{margin:0;font-weight:600}
+#measurements{margin-top:30px;scroll-margin-top:20px}
 </style>
 </head>
 <body>
@@ -29,6 +33,7 @@
 <h1>Paul<br>Coty IV.</h1>
 <p>Fashion · Commercial · Lifestyle · Fitness</p>
 <a class="link" href="#book">View portfolio ↓</a>
+<a class="link" style="margin-left:1em" href="#measurements">Measurements ↓</a>
 </div>
 <a href="assets/modeling/editorial.jpg">
 <img src="assets/modeling/editorial.jpg" alt="Paul Coty IV in a printed jacket and denim">
@@ -78,6 +83,17 @@
 <div class="eyebrow">02 / Profile</div>
 <h2>Paul Coty IV</h2>
 <p>Based in New York. Available for fashion, commercial, lifestyle and fitness modeling inquiries.</p>
+<h3 class="eyebrow" id="measurements">Measurements</h3>
+<dl class="measurements" aria-labelledby="measurements">
+<div><dt>Chest</dt><dd>41″</dd></div>
+<div><dt>Waist</dt><dd>33″</dd></div>
+<div><dt>Hips</dt><dd>38″</dd></div>
+<div><dt>Inseam</dt><dd>32″</dd></div>
+<div><dt>Neck</dt><dd>17″</dd></div>
+<div><dt>Shoulder width</dt><dd>20″</dd></div>
+<div><dt>Sleeve length</dt><dd>27″</dd></div>
+<div><dt>Outseam</dt><dd>43″</dd></div>
+</dl>
 </div>
 <div>
 <div class="eyebrow">03 / Booking</div>
